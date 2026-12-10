@@ -180,6 +180,7 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:5174",
     "https://smart-campus-6n5uee6t2-smart-campus6.vercel.app",
     "https://smart-campus-three-zeta.vercel.app",
+    "https://smart-campus-mu-ten.vercel.app",
 ]
 
 
